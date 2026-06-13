@@ -1,4 +1,4 @@
-# Lab 13 – Password Guessing with Hydra (xHydra) and Wordlist Analysis
+# – Password Guessing with Hydra (xHydra) and Wordlist Analysis
 
 ## Objective
 Use xHydra (Hydra GUI) to perform online password-guessing attacks against SSH and SMB services, capture the attack traffic with `tcpdump`, and analyze/filter password wordlists with `pw-inspector`.
