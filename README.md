@@ -1,4 +1,4 @@
-# Ethical Hacking Portfolio
+# Ethical Hacking Lab Portfolio
 
 A collection of hands-on labs completed as part of an Ethical Hacking / Penetration Testing course. Each lab was performed in an isolated virtual lab environment (Kali Linux, Ubuntu, Metasploitable 2, Windows 7, and Windows 10 VMs) and documents the tools, commands, and findings for each exercise.
 
@@ -6,19 +6,19 @@ A collection of hands-on labs completed as part of an Ethical Hacking / Penetrat
 
 ## Labs
 
- | Topic | Tools |
+| Lab | Topic | Tools |
 |-----|-------|-------|
-| (netcat-relay/) | Netcat file transfer & firewall-bypass relay | Netcat, iptables |
-| (recon-ng/) | OSINT reconnaissance | Recon-ng |
-| (nmap/) | Network scanning & service detection | Nmap, nslookup, host |
-| (scapy/) | Packet crafting, sniffing & traceroute internals | Scapy, tcpdump |
-| (lettercap/) | MITM attacks & session hijacking | Ettercap, Wireshark |
-| (meterpreter-port-forwarding/) | Meterpreter post-exploitation | Metasploit, Meterpreter |
-| (midterm-nessus-scan/) | Vulnerability scanning & backdoor detection | Nessus, Metasploit |
-| (metasploit-modules/) | Metasploit modules & client-side exploitation | Metasploit, msfvenom |
-| [(windows-cmd-recon/) | Windows user enumeration (SID/RID cycling) | sid2user, user2sid, enum, Recon-ng |
-| (remote-command-execution/) | Remote command execution | PsExec, sc, wmic, Netcat |
-| (hydra-password-guessing/) | Password guessing & wordlist analysis | xHydra, pw-inspector |
+| [Lab 2](lab02-netcat-relay/) | Netcat file transfer & firewall-bypass relay | Netcat, iptables |
+| [Lab 3](lab03-recon-ng/) | OSINT reconnaissance | Recon-ng |
+| [Lab 4](lab04-nmap/) | Network scanning & service detection | Nmap, nslookup, host |
+| [Lab 5](lab05-scapy/) | Packet crafting, sniffing & traceroute internals | Scapy, tcpdump |
+| [Lab 6](lab06-ettercap/) | MITM attacks & session hijacking | Ettercap, Wireshark |
+| [Lab 7](lab07-meterpreter-port-forwarding/) | Meterpreter post-exploitation | Metasploit, Meterpreter |
+| [Lab 8](lab08-midterm-nessus-scan/) | Vulnerability scanning & backdoor detection | Nessus, Metasploit |
+| [Lab 9–10](lab09-10-metasploit-modules/) | Metasploit modules & client-side exploitation | Metasploit, msfvenom |
+| [Lab 11](lab11-windows-cmd-recon/) | Windows user enumeration (SID/RID cycling) | sid2user, user2sid, enum, Recon-ng |
+| [Lab 12](lab12-remote-command-execution/) | Remote command execution | PsExec, sc, wmic, Netcat |
+| [Lab 13](lab13-hydra-password-guessing/) | Password guessing & wordlist analysis | xHydra, pw-inspector |
 
 ## Skills Demonstrated
 - Network reconnaissance and OSINT (Recon-ng, Nmap, WHOIS)
